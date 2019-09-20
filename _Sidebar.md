@@ -1,1 +1,1 @@
-* [[Meeting Minutes|Meeting-Minutes]]
+[[Meeting Minutes|Meeting-Minutes]]
