@@ -5,3 +5,8 @@ When we want to download a file, we need to assign to a process a task. Several 
 In order to maximize our bandwidth and deal with errors, one of the solution is to use multiple processes which download a specific file for each of them. This allow us to parallelize all the download. 
 Besides each process can manage his own error. Indeed, it's possible that one or multiple download have an issue. Then, each process can manage this one and do a different process. This allow us to continue to download and to manage error. 
 However the drawback of this architecture is that if we create too much process, we can have some difficulties from our system, because there are too much process. And, we can have some issue from our bandwidth. Indeed, we need to manage the number of process that we created, because if we create too much process no one can have enought traffic to download.
+
+
+## Library
+
+- libcurl (C++)
