@@ -1,12 +1,25 @@
-In order to download files, we need to think about our system and deal with different issues. 
+In order to download files, we need to think about our system and deal with different possible issues. When we want to download a file, we need to assign to a process a task. Several practices exist. 
 
-When we want to download a file, we need to assign to a process a task. Several practices exist. The first one consist of given only one process to download file one by one. This solution allows us to give to this process all the bandwidth of our computer. However, when we download a file, the server can have a limited bandwidth. Therefore, we couldn't take all the benefit of our bandwidth. Moreover, when we download a file, we could have an error and we need to manage this one. Indeed, the ressource could be available but we had an error of network. Then, we can reload the download but it will take the process of download.
+## Manage the bandwidth
 
-In order to maximize our bandwidth and deal with errors, one of the solution is to use multiple processes which download a specific file for each of them. This allow us to parallelize all the download. 
-Besides each process can manage his own error. Indeed, it's possible that one or multiple download have an issue. Then, each process can manage this one and do a different process. This allow us to continue to download and to manage error. 
-However the drawback of this architecture is that if we create too much process, we can have some difficulties from our system, because there are too much process. And, we can have some issue from our bandwidth. Indeed, we need to manage the number of process that we created, because if we create too much process no one can have enought traffic to download.
+First of all, we can given only one process to **download file one by one**. This solution allows us to give to this process **all the bandwidth** of our computer. However, when we download a file, the server can have a limited bandwidth. Therefore, we couldn't take all the benefit of our bandwidth.
+In order to maximize our bandwidth, one of the solution is to use multiple processes which download a specific file for each of them. This allow us to **parallelize all the download**.
+
+## Policy of errors
+
+When we download a file, we could have an error and we need to manage this one. Indeed, the resource could be available but an error of network happen. We need to think of how can manage this possibility. One of the solution could be to **download again this resource**. Indeed, this error could be just an transfer error. However, when we did a download, we need to check the integrity of our data in order to avoid corruption of our file. In the policy of download again the resource, we need to not block our process. Indeed, we can imagine that a resource couldn't be download, due to a file corruption or an error from server. When this occur, we need to inform the user that we receive an error and this can maybe indicate to the user that the next download from the same website will be not available. This leads us to a policy of **ignoring the file not available**. 
+
+
+In a single process architecture, we could have an important issue in case of an error. indeed, this **can block us** to download any other file in a **policy of retry to download**. Thus, in this case, the policy of ignoring the file could be more interesting. Indeed, if we manage an error, we can lose in speed of download files.
+
+in a multiple process architecture, each process can manage his own error. Indeed, it's possible that one or multiple download have an issue. Then, each process can manage this one and do a different process according the issue. This allow us to download continuously and to manage errors. In this case, we should have a **policy of manage error**. 
+
+## Multiple process download issues
+
+However the drawback of this architecture is that if we create too much process, we can have some difficulties from our system, because there are too much process. And, we can have some issue from our bandwidth. Indeed, we need to manage the number of process that we created, because if we create too much process no one can have enough traffic to download.
+
 
 
 ## Library
 
-- libcurl (C++)
+- CURL library - libcurl (C++)
