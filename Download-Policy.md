@@ -5,7 +5,7 @@ In order to download files, we need to think about our system and deal with diff
 First of all, we can given only one process to **download file one by one**. This solution allows us to give to this process **all the bandwidth** of our computer. However, when we download a file, the server can have a limited bandwidth. Therefore, we couldn't take all the benefit of our bandwidth.
 In order to maximize our bandwidth, one of the solution is to use multiple processes which download a specific file for each of them. This allow us to **parallelize all the download**.
 
-## Policy of errors
+## Policy of errors
 
 When we download a file, we could have an error and we need to manage this one. Indeed, the resource could be available but an error of network happen. We need to think of how can manage this possibility. One of the solution could be to **download again this resource**. Indeed, this error could be just an transfer error. However, when we did a download, we need to check the integrity of our data in order to avoid corruption of our file. In the policy of download again the resource, we need to not block our process. Indeed, we can imagine that a resource couldn't be download, due to a file corruption or an error from server. When this occur, we need to inform the user that we receive an error and this can maybe indicate to the user that the next download from the same website will be not available. This leads us to a policy of **ignoring the file not available**. 
 
