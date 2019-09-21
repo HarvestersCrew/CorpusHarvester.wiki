@@ -1,1 +1,2 @@
-[[Download Policy|Download-Policy]]
+- [[Download Policy|Download-Policy]]
+- [[Storing and indexation|Storing-Indexation]]
