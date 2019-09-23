@@ -18,8 +18,17 @@ in a multiple process architecture, each process can manage his own error. Indee
 
 However the drawback of this architecture is that if we create too much process, we can have some difficulties from our system, because there are too much process. And, we can have some issue from our bandwidth. Indeed, we need to manage the number of process that we created, because if we create too much process no one can have enough traffic to download.
 
+## Storage bandwidth
+
+If the bandwidth is not an issue, we could have a problem with the storage of our data. Here, I don't speak about the size of our disk, but in term of storage bandwidth. Indeed, if the speed of download is too important, but the storage rate isn't enough, we can have a bottleneck. In this situation, we need to take care of the download rate. For this purpose, we need to configure our system based on the architecture available.
+
 
 
 ## Library
 
 - CURL library - libcurl (C++)
+
+
+## Source 
+- https://en.wikipedia.org/wiki/Bandwidth_management
+- https://en.wikipedia.org/wiki/Network_congestion
