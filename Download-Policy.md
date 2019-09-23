@@ -32,3 +32,6 @@ If the bandwidth is not an issue, we could have a problem with the storage of ou
 ## Source 
 - https://en.wikipedia.org/wiki/Bandwidth_management
 - https://en.wikipedia.org/wiki/Network_congestion
+
+
+Read and do a point : https://docs.oracle.com/cd/A58617_01/server.804/a58238/ch2_succ.htm
