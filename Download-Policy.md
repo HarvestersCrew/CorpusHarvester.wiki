@@ -27,6 +27,10 @@ If the bandwidth is not an issue, we could have a problem with the storage of ou
 To avoid this issue, we could possibly have a setting menu available for the user in order to configure the available architecture. Moreover, in order to simplify the user's process, we could imagine a process which look at the current architecture and check the bandwidth available. This process allows us to have a control of our system and do a regulation of our system. Indeed, we could imagine that the user want to use less bandwidth, or less process in his current application. Thanks to this process, we could manage all of that.
 
 
+## Final Architecture
+
+In order to answer the different constraintes, we will use a parallelize architecture couple with a module which manage the different download's process. With that, we can manage the bandwidth and the computation needs. Moreover, if a process has an error, it sends a signal to the manager module. If 1/4 of the process has an error, we could imagine that the bandwidth of the source is not enought. In the worst case, it could be the source server which is not available. This allows us to inform the user of this issue.
+
 ## Library
 
 - CURL library - libcurl (C++)
