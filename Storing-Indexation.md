@@ -1,23 +1,23 @@
 ## Search engine indexing
 
 Search engine optimisation indexing collects, parses, and stores data to facilitate fast and accurate information retrieval
-The purpose of storing an index is to optimize speed and performance in finding relevant documents for a search query. Without an index, the search engine would scan every document in the corpus, which would require considerable time and computing power.
+The purpose of storing an index is to **optimize speed and performance** in finding relevant documents for a search query. Without an index, the search engine would scan every document in the corpus, which would require considerable time and computing power.
 
 ### Index design factors
 
 Major factors in designing a search engine's architecture include:
 
-1. Merge factors  
+1. **Merge factors**  
     How data enters the index, or how words or subject features are added to the index during text corpus traversal, and whether multiple indexers can work asynchronously. The indexer must first check whether it is updating old content or adding new content. Traversal typically correlates to the data collection policy. Search engine index merging is similar in concept to the SQL Merge command and other merge algorithms.
-2. Storage techniques   
+2. **Storage techniques**  
     How to store the index data, that is, whether information should be data compressed or filtered.
-3. Index size   
+3. **Index size**  
     How much computer storage is required to support the index.
-4. Lookup speed  
+4. **Lookup speed**  
     How quickly a word can be found in the inverted index. The speed of finding an entry in a data structure, compared with how quickly it can be updated or removed, is a central focus of computer science.
-5. Maintenance   
+5. **Maintenance**  
     How the index is maintained over time.
-6. Fault tolerance   
+6. **Fault tolerance**  
     How important it is for the service to be reliable. Issues include dealing with index corruption, determining whether bad data can be treated in isolation, dealing with bad hardware, partitioning, and schemes such as hash-based or composite partitioning,as well as replication.
 
 ### Index data structures
@@ -39,12 +39,12 @@ Search engine architectures vary in the way indexing is performed and in methods
 
 ### Compression
 
-Generating or maintaining a large-scale search engine index represents a significant storage and processing challenge. Many search engines utilize a form of compression to reduce the size of the indices on disk. Consider the following scenario for a full text, Internet search engine.
+Generating or maintaining a large-scale search engine index represents a **significant storage and processing challenge**. Many search engines utilize a form of **compression** to reduce the size of the indices on disk. Consider the following scenario for a full text, Internet search engine.
 
 It takes 8 bits (or 1 byte) to store a single character. Some encodings use 2 bytes per character
 The average number of characters in any given word on a page may be estimated at 5
 
-Given this scenario, an uncompressed index (assuming a non-conflated, simple, index) for 2 billion web pages would need to store 500 billion word entries. At 1 byte per character, or 5 bytes per word, this would require 2500 gigabytes of storage space alone.
+Given this scenario, an uncompressed index (assuming a non-conflated, simple, index) for 2 billion web pages would need to store 500 billion word entries. At 1 byte per character, or 5 bytes per word, this would require 2500 GB of storage space alone.
 
 
 ## Dublin Core meta data
