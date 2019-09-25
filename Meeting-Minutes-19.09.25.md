@@ -1,8 +1,3 @@
-
-Reunion 25/09/2019
-===
-
-
 ## Regis : Politique téléchargement
 ---
 ### Solution 
